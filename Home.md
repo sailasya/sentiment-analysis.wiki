@@ -8,7 +8,7 @@ It is very important these days to manage emotion levels. With the busy lives of
 Usage of real online social media data, we first investigate the relationship between users’ emotional states and their tweeting content, public engagement and behavioral patterns. We define a type of emotional-related attributes:  tweet level attributes from a single tweet including text, images and social interactions.
 
 
-** INTRODUCTION**
+**INTRODUCTION**
 
 Negative emotional state detection remains a serious problem at the present stage. Detection and managing the emotional state before it turns into severe problems is of great importance.  In recent years, several efforts have been done for emotion detection by researchers from different areas.  They have developed several strategies to measure emotions, including psychological questionnaire based interviews and physiological signal based measures. However, these methods have their limitations in several aspects. Psychological questionnaires typically contain a varied range of queries designed by psychologists. People are usually unwilling to try these questionnaires unless they need to. Physiological strategies usually require professional devices to measure users’ physiological and biochemical properties and need specialists to analyze the acquired data.
 
@@ -85,13 +85,13 @@ In this section, we describe about the challenges involved and the model frame w
 
 There are several challenges involved in this work. Some of the challenges faced and their corresponding solutions are given below as:
 
-1）Challenge 1: Social media platforms contain huge data. It is very difficult manually to label the data . So, efficient methods are required to automatically label the acquired data.
+1）_Challenge 1_ : Social media platforms contain huge data. It is very difficult manually to label the data . So, efficient methods are required to automatically label the acquired data.
 
-Our solution: we have constructed a emotion based-twitter-posting database using some sentence patterns like “I feel stressed/sad/happy/joy” etc. as the ground truth label for  emotional state detection from social media data.
+_Solution_: we have constructed a emotion based-twitter-posting database using some sentence patterns like “I feel stressed/sad/happy/joy” etc. as the ground truth label for  emotional state detection from social media data.
 
-2）Challenge 2: Tweets may contain images and videos. Since our project is based on textual format, it is mandatory that these images and videos must be deleted. On extraction of tweets through API, images and videos will be in URL format. These links are to be deleted.
+2）_Challenge 2_ : Tweets may contain images and videos. Since our project is based on textual format, it is mandatory that these images and videos must be deleted. On extraction of tweets through API, images and videos will be in URL format. These links are to be deleted.
 
-3 ) Challenge 3: Since LIWC (Linguistic Inquiry Word Count) is proprietary, count of positive and negative polarity words is obtained by processing each word.
+3 ) _Challenge 3_: Since LIWC (Linguistic Inquiry Word Count) is proprietary, count of positive and negative polarity words is obtained by processing each word.
 
 **EXPERIMENTAL RESULTS**
 
@@ -112,7 +112,9 @@ There are two types of APIs given by twitter. They are REST APIs and Streaming A
 Data extraction using python and tweepy. Steps involved in collecting raw tweets data 
 
 1) **Get access Tokens from Twitter APIs:**
-In order to access twitter REST APIs, We need to get access tokens from Twitter APIs. There are four tokens to be taken from Twitter APIs to collect required tweets data. They are 1) Consumer Key, 2) Consumer Secret, 3) Access Token and 4) Access Token Secret. Following are the steps to get the four tokens.
+In order to access twitter REST APIs, We need to get access tokens from Twitter APIs. There are four tokens to be taken from Twitter APIs to collect required tweets data. They are : 
+1) Consumer Key, 2) Consumer Secret, 3) Access Token and 4) Access Token Secret. 
+Following are the steps to get the four tokens.
 	Go to https://apps.twitter.com/ and log in with your twitter credentials.
 	 Click on “Create New App” button.
 	Complete the form, check the “agree to the terms” check box and click on “Create your Twitter application” Button
