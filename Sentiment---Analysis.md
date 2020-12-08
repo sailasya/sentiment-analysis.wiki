@@ -64,7 +64,7 @@ _**1) Tweet level attributes:**_
 
 Tweet level attributes explains about the contents of a single tweet. We defined textual attributes from each part of a tweet.
 
-a) Textual attributes:
+a) _Textual attributes_:
 
 The measure of these attributes is done through NLTK(Natural Language Processing Tool Kit)
 
@@ -94,11 +94,7 @@ _Solution_: Constructed a emotion based-twitter-posting database using some sent
 
 **EXPERIMENTAL RESULTS**
 
-_**6.1 Data Preprocessing**_
-
-Twitter is considered as a source for data. For data processing, first one needs to get raw tweets data from twitter. Secondly, pre-processing and extraction of features from the raw tweets are done for observation and analysis.
-
-_**Data collection:**_
+_**6.1 Data collection:**_
 
 Twitter has Official Twitter APIs for developers to collect publicly available tweets. There are many tools that use the official APIs to collect data. Tweepy, a python library that use Twitter APIs is used in this project.
 
@@ -128,6 +124,10 @@ In order to collect data, one needs to select the twitter users whose tweets are
 
 All the tweets collected are stored in organized structured format.
 
+_**6.1 Data Preprocessing**_
+
+Twitter is considered as a source for data. For data processing, first one needs to get raw tweets data from twitter. Secondly, pre-processing and extraction of features from the raw tweets are done for observation and analysis.
+
 Data Preprocessing involves following steps : 
 1) Removal of URLs in tweet text
 2) Removal of emoticons
@@ -154,9 +154,13 @@ Label	Positive	Negative	Neutral
 No of tweets	36507	14423	44719
 
 Average Number of Tweets per user	715.8235	282.8039	876.8431
+
 Average Number of Tweets per day	165.19	65.2624	202.3484
+
 Average Number of Tweets per week	1106.273	437.0606	1355.121
+
 Average Number of Tweets per user per day	7.5993	3.0023	9.3087
+
 Average Number of Tweets per user per week	42.0104	16.5972	51.4603
 
 **CONCLUSION**
