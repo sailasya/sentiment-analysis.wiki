@@ -109,13 +109,17 @@ Data extraction using python and tweepy. Steps involved in collecting raw tweets
 1) _Get access Tokens from Twitter APIs:_
 
 In order to access twitter REST APIs, one needs to get access tokens from Twitter APIs. There are four tokens to be taken from Twitter APIs to collect required tweets data. They are : 
-1) Consumer Key, 2) Consumer Secret, 3) Access Token and 4) Access Token Secret.
+a) Consumer Key, b) Consumer Secret, c) Access Token and d) Access Token Secret.
  
 Following are the steps to get the four tokens.
 	1) Go to https://apps.twitter.com/ and log in with your twitter credentials.
+
 	2) Click on “Create New App” button.
+
 	3) Complete the form, check the “agree to the terms” check box and click on “Create your Twitter application” Button
+
 	4) In the next page, click on “API keys” tab, and copy the application’s “API key” and “API secret”.
+
 	5) Scroll down and click “Create my access token”
 
 2) _Collect tweets data:_
