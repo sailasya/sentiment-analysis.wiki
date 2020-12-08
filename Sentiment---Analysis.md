@@ -90,7 +90,7 @@ _Solution_: Constructed a emotion based-twitter-posting database using some sent
 
 2）_Challenge 2_ : Tweets may contain images and videos. Since this project is based on textual format, it is mandatory that these images and videos must be deleted. On extraction of tweets through API, images and videos will be in URL format. These links are to be deleted.
 
-3)  _Challenge 3_: Since LIWC (Linguistic Inquiry Word Count) is proprietary, count of positive and negative polarity words is obtained by processing each word.
+3) _Challenge 3_ : Since LIWC (Linguistic Inquiry Word Count) is proprietary, count of positive and negative polarity words is obtained by processing each word.
 
 **EXPERIMENTAL RESULTS**
 
@@ -142,7 +142,7 @@ Data Preprocessing involves following steps :
 7) Count of positive and negative polarity words
 8) Grouping these modified tweets by user screen name or id
 
-**6.3 Data labeling:**
+_**6.3 Data labeling:**_
 
 Tweets are labeled as positive tweet (1), negative tweet(-1) and neutral tweets(0) based on the common sentence patterns that expresses the emotion of a person such as , “I feel happy”, “ I feel stressed” etc., This method of labeling is proved to be effective in emotional analysis .
 Now data is available for feature extraction, analysis, further processing.
