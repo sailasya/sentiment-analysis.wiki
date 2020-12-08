@@ -128,7 +128,7 @@ In order to collect data, one needs to select the twitter users whose tweets are
 
 All the tweets collected are stored in organized structured format.
 
-_**6.1 Data Preprocessing**_
+_**6.2 Data Preprocessing**_
 
 Twitter is considered as a source for data. For data processing, first one needs to get raw tweets data from twitter. Secondly, pre-processing and extraction of features from the raw tweets are done for observation and analysis.
 
