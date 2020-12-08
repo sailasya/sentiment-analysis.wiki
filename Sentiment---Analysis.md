@@ -118,7 +118,7 @@ Following are the steps to get the four tokens.
 	4) In the next page, click on “API keys” tab, and copy the application’s “API key” and “API secret”.
 	5) Scroll down and click “Create my access token”
 
-2)_ Collect tweets data:_
+2) _Collect tweets data:_
 
 In order to collect data, one needs to select the twitter users whose tweets are being collected. Selected two set of users who are active in twitter and then collected their tweets for a period of four months. Total number of tweets collected is around 40,000. Following is the code snippet to collect data for a specific user.
 
