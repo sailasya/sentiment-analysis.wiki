@@ -138,7 +138,7 @@ Data Preprocessing involves following steps :
 7) Count of positive and negative polarity words
 8) Grouping these modified tweets by user screen name or id
 
-**Data labeling:**
+**6.3 Data labeling:**
 
 Tweets are labeled as positive tweet (1), negative tweet(-1) and neutral tweets(0) based on the common sentence patterns that expresses the emotion of a person such as , “I feel happy”, “ I feel stressed” etc., This method of labeling is proved to be effective in emotional analysis .
 Now data is available for feature extraction, analysis, further processing.
